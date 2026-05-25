@@ -1,0 +1,444 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[vietnamese]{babel}
+\usepackage{amsmath,amssymb}
+\usepackage{geometry}
+\usepackage{enumitem}
+\usepackage{multicol}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usetikzlibrary{patterns}
+\usepackage{array}
+\usepackage{tabularx}
+\usepackage{fancyhdr}
+\usepackage{lastpage}
+
+\geometry{left=2cm, right=2cm, top=1.5cm, bottom=2cm}
+\pagestyle{fancy}
+\fancyhf{}
+\rfoot{Trang \thepage/\pageref{LastPage}}
+\renewcommand{\headrulewidth}{0pt}
+
+\newcommand{\dapan}[4]{%
+\begin{tabular}{p{0.23\textwidth}p{0.23\textwidth}p{0.23\textwidth}p{0.23\textwidth}}
+\textbf{A.} #1 & \textbf{B.} #2 & \textbf{C.} #3 & \textbf{D.} #4
+\end{tabular}
+}
+
+\newcommand{\dapanhai}[4]{%
+\begin{tabular}{p{0.46\textwidth}p{0.46\textwidth}}
+\textbf{A.} #1 & \textbf{B.} #2 \\
+\textbf{C.} #3 & \textbf{D.} #4
+\end{tabular}
+}
+
+\begin{document}
+
+\begin{center}
+\begin{tabular}{|p{0.35\textwidth}|p{0.60\textwidth}|}
+\hline
+\centering \textbf{SỞ GD\&ĐT SƠN LA} \newline
+\centering \textbf{ĐỀ CHÍNH THỨC} \newline
+\centering \textit{(Đề thi có 04 trang)}
+&
+\centering \textbf{KỲ THI THỬ TỐT NGHIỆP THPT LẦN THỨ 3} \newline
+\centering \textbf{NĂM HỌC 2025 -- 2026} \newline
+\centering \textbf{MÔN: VẬT LÍ} \newline
+\centering \textit{Thời gian làm bài: 50 phút, không kể thời gian phát đề}
+\tabularnewline
+\hline
+\end{tabular}
+\end{center}
+
+\vspace{0.3cm}
+
+\textbf{Họ và tên thí sinh:} \dotfill \textbf{SBD:} \dotfill
+
+\vspace{0.5cm}
+
+\textbf{PHẦN I. Thí sinh trả lời từ câu 1 đến câu 18.} Mỗi câu hỏi thí sinh chỉ chọn một phương án.
+
+\vspace{0.3cm}
+
+\textbf{Câu 1.} Trong y học, kỹ thuật ``đánh dấu phóng xạ'' thường sử dụng các đồng vị có chu kì bán rã ngắn để chẩn đoán bệnh. Nguyên lý cơ bản của kỹ thuật này là gì?
+
+\textbf{A.} Sử dụng năng lượng của tia phóng xạ để tiêu diệt trực tiếp các tế bào ung thư đang khu trú.
+
+\textbf{B.} Đưa đồng vị phóng xạ vào cơ thể để theo dõi sự tập trung hoặc di chuyển của chúng thông qua việc ghi đo bức xạ từ bên ngoài.
+
+\textbf{C.} Dùng các hạt alpha bắn phá vào nhân tế bào để làm thay đổi cấu trúc di truyền của các loại virus gây bệnh.
+
+\textbf{D.} Sử dụng tia gamma để chiếu xạ thực phẩm nhằm tiêu diệt vi khuẩn và kéo dài thời gian bảo quản.
+
+\vspace{0.3cm}
+
+\textbf{Câu 2.} Đồ thị nào sau đây biểu diễn đúng định luật Boyle
+
+\begin{center}
+\begin{tikzpicture}[scale=0.7]
+% Hình 1: đường cong hyperbol p-1/V
+\begin{scope}[shift={(0,0)}]
+\draw[->] (0,0) -- (3.5,0) node[below] {$1/V$};
+\draw[->] (0,0) -- (0,3.5) node[left] {$p$};
+\node[below left] at (0,0) {O};
+\draw[thick] (0.5,3) .. controls (1,1.5) and (2,0.8) .. (3,0.5);
+\node[below] at (1.75,-0.5) {Hình 1};
+\end{scope}
+% Hình 2: đường thẳng qua gốc
+\begin{scope}[shift={(5,0)}]
+\draw[->] (0,0) -- (3.5,0) node[below] {$1/V$};
+\draw[->] (0,0) -- (0,3.5) node[left] {$p$};
+\node[below left] at (0,0) {O};
+\draw[thick, dashed] (0.3,0.3) -- (1.5,1.5);
+\draw[thick] (1.5,1.5) -- (3,3);
+\node[below] at (1.75,-0.5) {Hình 2};
+\end{scope}
+% Hình 3: đường nằm ngang
+\begin{scope}[shift={(10,0)}]
+\draw[->] (0,0) -- (3.5,0) node[below] {$1/V$};
+\draw[->] (0,0) -- (0,3.5) node[left] {$p$};
+\node[below left] at (0,0) {O};
+\draw[thick, dashed] (0.5,2) -- (1.5,2);
+\draw[thick] (1.5,2) -- (3,2);
+\node[below] at (1.75,-0.5) {Hình 3};
+\end{scope}
+% Hình 4: đường thẳng đứng
+\begin{scope}[shift={(15,0)}]
+\draw[->] (0,0) -- (3.5,0) node[below] {$1/V$};
+\draw[->] (0,0) -- (0,3.5) node[left] {$p$};
+\node[below left] at (0,0) {O};
+\draw[thick, dashed] (2,0.5) -- (2,1.5);
+\draw[thick] (2,1.5) -- (2,3);
+\node[below] at (1.75,-0.5) {Hình 4};
+\end{scope}
+\end{tikzpicture}
+\end{center}
+
+\dapan{Hình 3.}{Hình 4.}{Hình 1.}{Hình 2.}
+
+\vspace{0.3cm}
+
+\textbf{Câu 3.} Các biểu thức sau đây mô tả sự biến thiên nội năng ($\Delta U$) của hệ trong các quá trình khác nhau. Phát biểu nào dưới đây diễn giải \textbf{không đúng} về mặt vật lý?
+
+\textbf{A.} $\Delta U = A$, khi $A > 0$ và khi $A < 0$: Hệ chỉ trao đổi công với bên ngoài.
+
+\textbf{B.} $\Delta U = Q$, khi $Q > 0$ và khi $Q < 0$: Hệ chỉ trao đổi nhiệt với bên ngoài.
+
+\textbf{C.} $\Delta U = A + Q$, khi $Q > 0$ và khi $A < 0$: Hệ nhận nhiệt để thực hiện công.
+
+\textbf{D.} $\Delta U = A + Q$, khi $Q < 0$ và khi $A > 0$: Hệ nhận nhiệt để thực hiện công.
+
+\vspace{0.3cm}
+
+\textbf{Câu 4.} Số neutron trong hạt nhân $^{A}_{Z}\text{X}$ là
+
+\dapan{Z.}{A -- Z.}{A + Z.}{A.}
+
+\vspace{0.3cm}
+
+\textbf{Câu 5.} Nội năng của một vật là
+
+\textbf{A.} tổng nhiệt lượng và cơ năng mà vật nhận được trong quá truyền nhiệt và thực hiện công.
+
+\textbf{B.} tổng động năng và thế năng của các phân tử cấu tạo nên vật.
+
+\textbf{C.} nhiệt lượng mà vật nhận được trong quá trình truyền nhiệt.
+
+\textbf{D.} tổng động năng và thế năng của vật.
+
+\vspace{0.3cm}
+
+\textbf{Câu 6.} Lực nào làm thay đổi phương của hạt anpha $\left(^{4}_{2}\text{He}\right)$ khi được bắn vào lá vàng mỏng?
+
+\textbf{A.} Lực hút tĩnh điện giữa các electron của phân tử vàng và $^{4}_{2}\text{He}$
+
+\textbf{B.} Lực đẩy tĩnh điện giữa hạt nhân $^{197}_{79}\text{Au}$ và $^{4}_{2}\text{He}$
+
+\textbf{C.} Lực hạt nhân giúp hạt nhân $^{197}_{79}\text{Au}$ hút $^{4}_{2}\text{He}$
+
+\textbf{D.} Lực hạt nhân giúp hạt nhân $^{197}_{79}\text{Au}$ đẩy $^{4}_{2}\text{He}$
+
+\vspace{0.3cm}
+
+\textbf{Câu 7.} Trong thời tiết lạnh giá, cơ thể con người bị tiêu hao một phần năng lượng đáng kể để làm ấm luồng không khí hít vào phổi. Giả sử nhiệt dung riêng của không khí là $c = 1005 \; \text{J/(kg.K)}$ và khối lượng riêng của không khí ở điều kiện nhiệt độ môi trường là $\rho = 1{,}29 \; \text{kg/m}^3$. Vào một ngày mùa đông lạnh giá khi nhiệt độ không khí là $10\;^{\circ}\text{C}$, một người hít vào mỗi hơi thở trung bình 0,45 lít không khí. Để làm ấm lượng không khí này lên bằng nhiệt độ cơ thể $(37\;^{\circ}\text{C})$, nhiệt lượng mà cơ thể cần cung cấp để làm ấm lượng khí hít vào xấp xỉ là
+
+\dapan{$15{,}8 \; \text{J}$}{$18{,}2 \; \text{J}$}{$15685{,}0 \; \text{J}$}{$16335{,}0 \; \text{J}$}
+
+\vspace{0.3cm}
+
+\textbf{Câu 8.} Đại lượng nào sau đây được giữ không đổi theo định luật Charles?
+
+\dapanhai{Chỉ nhiệt độ khí.}{Khối lượng khí và áp suất khí.}{Chỉ khối lượng khí.}{Khối lượng khí và nhiệt độ khí.}
+
+\vspace{0.3cm}
+
+\textbf{Câu 9.} Gọi $k$ là hằng số Boltzmann, $T$ là nhiệt độ tuyệt đối của khối khí lí tưởng. Động năng tịnh tiến trung bình của phân tử khí được xác định bởi công thức
+
+\dapan{$\overline{E_d} = \dfrac{3}{2}kT$.}{$\overline{E_d} = \dfrac{3}{2}kT^2$.}{$\overline{E_d} = \dfrac{2}{3}kT^2$.}{$\overline{E_d} = \dfrac{2}{3}kT$.}
+
+\vspace{0.3cm}
+
+\textbf{Câu 10.} Một khung dây dẫn có dạng tam giác vuông cân $ADC$ như hình vẽ. Khung dây đặt trong từ trường đều có cảm ứng từ $B = 0{,}1 \; \text{T}$ sao cho vectơ cảm ứng từ vuông góc với mặt phẳng $ADC$ (hình vẽ). Biết $AD = AC = 20 \; \text{cm}$, dòng điện qua khung có cường độ $I = 5 \; \text{A}$ theo chiều $CADC$. Bỏ qua trọng lượng khung dây, nếu khung tự do thì hệ lực từ tác dụng lên khung làm cho khung
+
+\begin{center}
+\begin{tikzpicture}[scale=0.8]
+\draw[thick] (0,0) node[below left] {A} -- (0,3) node[above left] {D} -- (4,0) node[below right] {C} -- cycle;
+\draw (0,0) rectangle (0.3,0.3);
+\node at (2,1) {$\odot \; \vec{B}$};
+\end{tikzpicture}
+\end{center}
+
+\dapanhai{chuyển động sang phải.}{chuyển động xuống dưới.}{chuyển động sang trái.}{đứng yên.}
+
+\vspace{0.3cm}
+
+\textbf{Câu 11.} Cho hai dây dẫn đặt gần nhau và song song với nhau. Khi cho hai dòng điện cùng chiều chạy qua hai dây dẫn thì hai dây dẫn
+
+\dapan{đều dao động.}{đẩy nhau.}{hút nhau.}{không tương tác.}
+
+\vspace{0.3cm}
+
+\textbf{Câu 12.} Khi nói về hạt $\alpha$ và hạt $\beta^-$, phát biểu nào sau đây là \textbf{không} đúng?
+
+\textbf{A.} Hạt $\alpha$ và hạt $\beta^-$ được phóng ra từ cùng một đồng vị phóng xạ.
+
+\textbf{B.} Hạt $\alpha$ và hạt $\beta^-$ được phóng ra có tốc độ bằng nhau (gần bằng tốc độ ánh sáng).
+
+\textbf{C.} Khi đi qua điện trường giữa hai bản tụ hạt $\alpha$ và hạt $\beta^-$ bị lệch về hai phía khác nhau.
+
+\textbf{D.} Hạt $\alpha$ và hạt $\beta^-$ có khối lượng bằng nhau.
+
+\vspace{0.3cm}
+
+\textbf{Câu 13.} Nguyên lý hoạt động chung của các loại nhiệt kế thường dùng (như nhiệt kế thủy ngân, nhiệt kế rượu) dựa trên hiện tượng nào sau đây?
+
+\textbf{A.} Sự bay hơi của các chất lỏng.
+
+\textbf{B.} Sự dẫn nhiệt của các chất rắn.
+
+\textbf{C.} Sự nở vì nhiệt của các chất.
+
+\textbf{D.} Sự thay đổi màu sắc của các chất khi nhiệt độ thay đổi.
+
+\vspace{0.3cm}
+
+\textbf{Câu 14.} Nhiệt hoá hơi riêng của một chất là nhiệt lượng cần cung cấp cho
+
+\textbf{A.} 1 kg chất đó để nhiệt độ của nó tăng thêm $1\;^{\circ}\text{C}$.
+
+\textbf{B.} một lượng chất đó (ở trạng thái lỏng) hóa hơi hoàn toàn ở nhiệt độ sôi.
+
+\textbf{C.} 1 kg chất đó (ở trạng thái rắn) hóa hơi hoàn toàn ở nhiệt độ xác định.
+
+\textbf{D.} 1 kg chất đó (ở trạng thái lỏng) hóa hơi hoàn toàn ở nhiệt độ xác định.
+
+\vspace{0.3cm}
+
+\textbf{Câu 15.} Một dây dẫn thẳng dài, cố định, nằm ngang có dòng điện cường độ $I$ không đổi chạy qua như hình vẽ. Một khung dây dẫn kín $abcd$ hình chữ nhật đặt trong cùng một mặt phẳng nằm ngang với dây dẫn. Khung dây chuyển động thẳng đều với vận tốc $\vec{v}$ theo phương ngang, băng qua phía dưới dây dẫn từ khoảng cách xa lại gần rồi ra xa. Trong suốt quá trình đó, chiều dòng điện cảm ứng xuất hiện trong khung dây (nếu có) thay đổi như thế nào?
+
+\begin{center}
+\begin{tikzpicture}[scale=0.7]
+% Mặt phẳng ngang
+\fill[gray!15] (-2,-1.5) -- (7,-1.5) -- (7,2) -- (-2,2) -- cycle;
+\draw (-2,-1.5) -- (7,-1.5) -- (7,2) -- (-2,2) -- cycle;
+% Dây dẫn thẳng
+\draw[thick, dashed] (1.5,2) -- (1.5,0.5);
+\draw[thick] (1.5,0.5) -- (1.5,-1.5);
+\node[above] at (1.5,2.2) {I};
+% Khung dây
+\draw[very thick] (3.5,0.5) rectangle (6,1.5);
+\node[above] at (3.5,1.5) {a};
+\node[above] at (6,1.5) {b};
+\node[below] at (6,0.5) {c};
+\node[below] at (3.5,0.5) {d};
+% Vận tốc
+\draw[->, very thick] (4.5,1) -- (3,1) node[above, midway] {$\vec{v}$};
+\end{tikzpicture}
+\end{center}
+
+\textbf{A.} Luôn có chiều $dabcd$ trong suốt quá trình chuyển động.
+
+\textbf{B.} Lúc đầu có chiều $adcba$, khi khung nằm đối xứng dưới dây dẫn thì đổi sang chiều $dabcd$, và cuối cùng đổi lại chiều $adcba$.
+
+\textbf{C.} Lúc đầu có chiều $adcba$, lúc sau có chiều $dabcd$.
+
+\textbf{D.} Lúc đầu có chiều $dabcd$, lúc sau có chiều $adcba$.
+
+\vspace{0.3cm}
+
+\textbf{Câu 16.} Trên nhãn các loại bình xịt côn trùng, sơn xịt hoặc bình gas mini (vỏ bằng kim loại), thường có dòng cảnh báo: \textit{``Không được ném bình vào lửa, ngay cả khi đã dùng hết''}. Xét dưới góc độ Vật lý, khuyến cáo này nhằm mục đích gì?
+
+\textbf{A.} Tránh việc vỏ bình kim loại bị nóng chảy dưới tác dụng của nhiệt độ cao.
+
+\textbf{B.} Tiết kiệm tài nguyên bằng cách thu gom vỏ bình để tái chế.
+
+\textbf{C.} Tránh việc áp suất trong bình giảm đột ngột do nhiệt độ làm vỏ bình biến dạng và rò rỉ hóa chất.
+
+\textbf{D.} Ngăn chặn việc nhiệt độ tăng cao làm áp suất khí còn lại trong bình tăng mạnh, vượt quá giới hạn bền của vỏ bình gây ra nổ.
+
+\vspace{0.3cm}
+
+\textbf{Câu 17.} Một máy biến áp lí tưởng, cuộn sơ cấp có $N_1$ vòng dây, cuộn thứ cấp có $N_2$ vòng dây. Khi đặt vào hai đầu cuộn sơ cấp điện áp hiệu dụng $U_1$ thì điện áp hiệu dụng ở hai đầu cuộn thứ cấp là
+
+\dapan{$U_2 = \dfrac{N_2}{U_1 \cdot N_2}$.}{$U_2 = \dfrac{N_1}{N_2} U_1$.}{$U_2 = \dfrac{N_2}{N_1} U_1$.}{$U_2 = \dfrac{N_2}{U_1 \cdot N_1}$.}
+
+\vspace{0.3cm}
+
+\textbf{Câu 18.} Trong quá trình nung nóng đẳng áp một khối lượng khí xác định, khoảng cách giữa các phân tử khí
+
+\dapanhai{không đổi.}{giảm đến cực tiểu rồi tăng lên.}{giảm đi.}{tăng lên.}
+
+\vspace{0.5cm}
+
+\textbf{PHẦN II. Thí sinh trả lời từ câu 1 đến câu 4.} Trong mỗi ý a), b), c), d) ở mỗi câu, thí sinh chọn đúng hoặc sai.
+
+\vspace{0.3cm}
+
+\textbf{Câu 1.} Pin hạt nhân Betavoltaic hoạt động dựa trên nguyên lí sử dụng các hạt electron năng lượng cao phát ra từ quá trình phân rã của đồng vị phóng xạ như Nickel -- 63 ($^{63}_{28}\text{Ni}$) bắn vào lớp bán dẫn silicon tạo ra cặp electron -- lỗ trống, tương tự như cách photon ánh sáng kích hoạt pin mặt trời. $^{63}_{28}\text{Ni}$ có chu kì bán rã là 100 năm. Năng lượng trung bình của hạt $\beta^-$ tạo ra khoảng 17,4 keV (mức năng lượng thấp, dễ dàng chặn lại bởi vỏ bọc mỏng, không xuyên thấu gây hại cho cơ thể). Trong y tế, pin hạt nhân là giải pháp lí tưởng cho máy trợ tim. Cho 1 năm có 365 ngày.
+
+\textbf{a)} Pin Betavoltaic hoạt động giống như một ``pin Mặt trời trong bóng tối'' nơi hạt $\beta^-$ đóng vai trò thay thế cho các hạt photon.
+
+\textbf{b)} Pin Nickel -- 63 có thể tích hợp an toàn trong cơ thể người (máy trợ tim) mà không cần lớp che chắn chì dày hàng mét.
+
+\textbf{c)} Hằng số phóng xạ của Nickel -- 63 là $\lambda \approx 2{,}2 \cdot 10^{-10} \; \text{s}^{-1}$.
+
+\textbf{d)} Một trạm cảm biến đặt dưới đáy đại dương sâu 6000 m để theo dõi động đất. Trạm này yêu cầu một công suất điện duy trì ổn định là $\mathcal{P} = 2 \; \text{mW}$ và hoạt động liên tục trong 20 năm mà không cần bảo trì. Các kĩ sư quyết định sử dụng pin hạt nhân đồng vị phóng xạ Nickel -- 63. Biết khối lượng mol của $^{63}_{28}\text{Ni}$ là $63 \; \text{g/mol}$. Hiệu suất chuyển đổi từ năng lượng tia $\beta^-$ sang điện năng của lớp bán dẫn là 8\%. Cho $1 \; \text{eV} = 1{,}6 \cdot 10^{-19} \; \text{J}$; $N_A = 6{,}022 \cdot 10^{23} \; \text{mol}^{-1}$. Để 20 năm trạm vẫn đủ công suất $\mathcal{P}$ thì khối lượng Nickel -- 63 cần thiết để chế tạo viên pin này là 0,49 gam.
+
+\vspace{0.3cm}
+
+\textbf{Câu 2.} Một đoạn dây dẫn MN có chiều dài 40 cm, khối lượng $m = 10 \; \text{g}$, được treo bằng hai sợi dây nhẹ không giãn, cả hệ thống nằm trong mặt phẳng thẳng đứng và đặt trong từ trường đều có cảm ứng từ $\vec{B}$ vuông góc với mặt phẳng chứa MN (hình vẽ). Biết độ lớn của cảm ứng từ là $B = 0{,}05 \; \text{T}$. Lấy $g = 10 \; \text{m/s}^2$.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.65]
+% Tường
+\fill[pattern=north east lines] (-0.5,4) rectangle (5.5,4.3);
+\draw (-0.5,4) -- (5.5,4);
+% Dây treo
+\draw (0,4) -- (0,0);
+\draw (5,4) -- (5,0);
+% Thanh MN
+\fill[black] (0,-0.1) rectangle (5,0.1);
+\node[below left] at (0,0) {M};
+\node[below right] at (5,0) {N};
+% Từ trường
+\node at (2.5,2.5) {$\vec{B}$};
+\draw (2.5,1.8) circle (0.3);
+\draw (2.2,1.5) -- (2.8,2.1);
+\draw (2.8,1.5) -- (2.2,2.1);
+\end{tikzpicture}
+\end{center}
+
+\textbf{a)} Luôn có lực từ tác dụng lên dây dẫn MN.
+
+\textbf{b)} Để lực từ tác dụng lên MN thẳng đứng từ dưới lên trên thì dòng điện qua MN có chiều từ N đến M.
+
+\textbf{c)} Để lực căng của hai dây bằng không thì dòng điện chạy qua MN có độ lớn là 5 A và có chiều từ M đến N.
+
+\textbf{d)} Cho dòng điện có cường độ 10 A chạy từ N đến M. Thay đổi hướng của từ trường $\vec{B}$ $90^{\circ}$ so với hướng ban đầu thì khi cân bằng hai dây treo hợp với phương thẳng đứng góc $\alpha$.
+
+\vspace{0.3cm}
+
+\textbf{Câu 3.} Một khối khí lí tưởng biến đổi trạng thái từ (1) đến (2) đến (3) rồi về (1) như hình bên. Đường biến đổi từ trạng thái (3) đến (1) là một nhánh của đường hypebol. Biết nhiệt độ ở trạng thái (1) là $T_1 = 27\;^{\circ}\text{C}$.
+
+\begin{center}
+\begin{tikzpicture}[scale=0.85]
+\draw[->] (0,0) -- (5.5,0) node[below] {$V$ (l)};
+\draw[->] (0,0) -- (0,4.5) node[left] {$p$ ($\times 10^5$ Pa)};
+\node[below left] at (0,0) {0};
+% Trục
+\draw[dashed] (0,3) node[left] {3} -- (1.5,3);
+\draw[dashed] (0,1) node[left] {1} -- (5,1);
+\draw[dashed] (1.5,0) node[below] {3} -- (1.5,3);
+% Trạng thái
+\filldraw (1.5,3) circle (0.06) node[above left] {(1)};
+\filldraw (5,3) circle (0.06) node[above right] {(2)};
+\filldraw (5,1) circle (0.06) node[below right] {(3)};
+% Quá trình
+\draw[->, thick] (1.5,3) -- (3.25,3);
+\draw[thick] (3.25,3) -- (5,3);
+\draw[->, thick] (5,3) -- (5,2);
+\draw[thick] (5,2) -- (5,1);
+\draw[thick] (5,1) .. controls (3,1.2) and (2,2) .. (1.5,3);
+\draw[->, thick] (3,1.35) -- (2.5,1.7);
+\end{tikzpicture}
+\end{center}
+
+\textbf{a)} Nhiệt độ ở trạng thái (3) là 300 K.
+
+\textbf{b)} Thể tích của khối khí ở trạng thái (2) là $V_2 = 9 \; \text{l}$.
+
+\textbf{c)} Trong quá trình biến đổi từ trạng thái (2) đến (3) khối khí không thực hiện công.
+
+\textbf{d)} Quá trình biến đổi từ trạng thái (1) đến (2) nội năng của khí đã giảm.
+
+\vspace{0.3cm}
+
+\textbf{Câu 4.} Để xác định nhiệt nóng chảy riêng của nước đá, có thể tiến hành thí nghiệm theo sơ đồ nguyên lí như hình dưới đây. Dòng điện làm nóng dây điện trở trong một nhiệt lượng kế và làm nước đá nóng chảy. Lượng nước thu được sau khi toàn bộ nước đá nóng chảy được đem đi cân thì thấy nó có khối lượng 15 g. Công suất điện tiêu thụ được xác định bằng oát kế là 24 W. Thời gian đun được xác định bằng đồng hồ là 180 s. Bỏ qua sự trao đổi nhiệt với môi trường xung quanh.
+
+\textbf{a)} Ở áp suất tiêu chuẩn, nước đá tinh khiết nóng chảy ở nhiệt độ $100\;^{\circ}\text{C}$.
+
+\textbf{b)} Khi nóng chảy hoàn toàn, thể tích nước tạo thành bằng tổng thể tích nước đá ban đầu.
+
+\textbf{c)} Nhiệt lượng nước đá nhận được từ dây điện trở trong thời gian đun là 4320 J.
+
+\textbf{d)} Nhiệt nóng chảy riêng của nước đá đo được là $\lambda = 3{,}3 \cdot 10^5 \; \text{J/kg}$.
+
+\vspace{0.5cm}
+
+\textbf{PHẦN III. Thí sinh trả lời từ câu 1 đến câu 6.}
+
+\vspace{0.3cm}
+
+\textbf{Câu 1.} Polonium -- 210 ($^{210}_{84}\text{Po}$) là chất phóng xạ $\alpha$ có chu kì bán rã 138 ngày và biến đổi thành Plumbum -- 206 ($^{206}_{82}\text{Pb}$). Ban đầu một mẫu có trong đó 80\% khối lượng là chất phóng xạ $^{210}_{84}\text{Po}$, phần còn lại không có tính phóng xạ. Giả sử toàn bộ hạt $\alpha$ sinh ra trong quá trình phóng xạ đều thoát ra khỏi mẫu. Lấy khối lượng các hạt nhân bằng số khối của chúng tính theo đơn vị amu. Sau bao nhiêu ngày thì khối lượng $^{210}_{84}\text{Po}$ chiếm 30\% khối lượng của mẫu (kết quả làm tròn đến chữ số hàng đơn vị)?
+
+\vspace{0.3cm}
+
+\textbf{Câu 2.} Hình bên mô tả một chiếc bàn là hơi nước. Nước từ một bình chứa nhỏ giọt vào một tấm kim loại được nung nóng bằng điện. Bộ phận làm nóng tiêu thụ công suất điện $\mathcal{P} = 1000 \; \text{W}$. Giả sử rằng toàn bộ năng lượng điện từ bộ phận làm nóng được truyền đến tấm kim loại. Tấm kim loại luôn được duy trì ở nhiệt độ làm việc của nó. Nước ở $27\;^{\circ}\text{C}$ nhỏ giọt vào tấm kim loại biến thành hơi nước ở $100\;^{\circ}\text{C}$ liên tục bay ra từ bàn là. Nhiệt hóa hơi riêng của nước là $L = 2{,}3 \cdot 10^6 \; \text{J/kg}$, nhiệt dung riêng của nước là $c = 4200 \; \text{J/(kg.K)}$. Mỗi phút bàn là tạo ra bao nhiêu gam hơi nước (kết quả làm tròn đến chữ số hàng đơn vị)?
+
+\vspace{0.3cm}
+
+\textbf{Câu 3.} Hình bên mô tả cấu tạo của một chiếc ghế nâng hạ bằng khí thông qua chuyển động lên xuống của một xilanh được gắn với mặt ghế. Thanh nén khí được gắn cố định trên đế đóng vai trò như một pittông. Bên trong xilanh có chứa một lượng khí. Tổng khối lượng của mặt ghế và xilanh là 6 kg, tiết diện của thanh nén là $S = 30 \; \text{cm}^2$. Một học sinh có khối lượng 45 kg ngồi hoàn toàn lên ghế (hai chân không chạm mặt sàn) thì mặt ghế hạ xuống một đoạn 10 cm rồi dừng lại. Coi nhiệt độ của khí trong xilanh không đổi, áp suất khí quyển là $p_0 = 10^5 \; \text{Pa}$ và $g = 10 \; \text{m/s}^2$. Bỏ qua ma sát giữa thanh nén và xilanh. Hỏi khi ghế để trống thì cột khí trong xilanh có chiều cao là bao nhiêu xentimét (cm)?
+
+\vspace{0.3cm}
+
+\textbf{Câu 4.} Một bình đun nước có công suất không đổi, trên bình có nhiệt kế hiển thị nhiệt độ tức thời của nước trong bình. Một bạn học sinh dùng bình để đun nước pha trà. Ban đầu trong bình có chứa một khối lượng nước $m_0 = 0{,}5 \; \text{kg}$, nhiệt độ hiển thị là $t_0 = 20\;^{\circ}\text{C}$. Sau khoảng thời gian đun $\Delta t = 2$ phút thì nhiệt độ hiển thị là $t_1 = 50\;^{\circ}\text{C}$, đồng thời bạn học sinh thêm một khối lượng nước $m$ ở nhiệt độ $t'$ vào trong bình. Bạn học sinh đun thêm 5 phút thì nhiệt độ của nước đạt $t_2 = 70\;^{\circ}\text{C}$; tiếp tục đun thêm 5 phút nữa thì nước bắt đầu sôi. Bỏ qua mất mát nhiệt ra môi trường và coi quá trình trao đổi nhiệt diễn ra nhanh chóng. Biết nhiệt dung riêng của nước là $c = 4200 \; \text{J/kg}$. Khối lượng nước $m$ mà bạn học sinh đã thêm vào trong bình là bao nhiêu kg?
+
+\vspace{0.3cm}
+
+\textbf{Câu 5.} Hạt nhân $^{13}_{6}\text{C}$ có khối lượng $m_C = 13{,}0001 \; \text{amu}$. Cho khối lượng proton và neutron lần lượt là $m_p = 1{,}0073 \; \text{amu}$ và $m_n = 1{,}0087 \; \text{amu}$. Lấy $1 \; \text{amu} = 931{,}5 \; \text{MeV}/c^2$. Năng lượng liên kết của $^{13}_{6}\text{C}$ là bao nhiêu MeV (kết quả làm tròn đến chữ số hàng phần mười)?
+
+\vspace{0.3cm}
+
+\textbf{Câu 6.} Một dây dẫn bằng đồng có tiết diện ngang $S = 1{,}5 \; \text{mm}^2$, điện trở suất $\rho = 1{,}7 \cdot 10^{-8} \; \Omega\text{.m}$, được uốn thành nửa vòng tròn tâm O có bán kính $R = 20 \; \text{cm}$ như hình vẽ. Hai đoạn dây dẫn OM và OP cùng loại với dây trên. Dây OM cố định, dây OP quay quanh O sao cho P luôn tiếp xúc với cung tròn. Hệ thống đặt trong từ trường đều có độ lớn cảm ứng từ $B = 0{,}2 \; \text{T}$ có hướng vuông góc với mặt phẳng chứa nửa vòng tròn. Tại thời điểm ban đầu OP trùng với OM và góc quay $\alpha = \widehat{POM}$ của OP kể từ thời điểm ban đầu được xác định bởi biểu thức $\alpha = 2t$ ($\alpha$ tính theo đơn vị rad, $t$ tính theo đơn vị giây). Độ lớn cường độ dòng điện cảm ứng tại thời điểm $t = 1$ giây là bao nhiêu ampe (kết quả làm tròn đến chữ số hàng phần mười)?
+
+\begin{center}
+\begin{tikzpicture}[scale=1.2]
+% Nửa vòng tròn
+\draw[thick] (-2.5,0) arc (180:0:2.5);
+% Bán kính OM và OP
+\draw[thick] (0,0) -- (2.5,0) node[right] {M};
+\draw[thick] (0,0) -- (1.77,1.77) node[above right] {P};
+\node[below] at (0,0) {O};
+% Nút N
+\node[left] at (-2.5,0) {N};
+% Từ trường
+\node at (-0.8,1.5) {$\otimes \; \vec{B}$};
+% Điểm
+\filldraw (0,0) circle (0.05);
+\filldraw (2.5,0) circle (0.05);
+\filldraw (-2.5,0) circle (0.05);
+\filldraw (1.77,1.77) circle (0.05);
+\end{tikzpicture}
+\end{center}
+
+\vspace{0.5cm}
+
+\begin{center}
+\textbf{\textit{------------- Hết -------------}}
+\end{center}
+
+\begin{center}
+\textit{Thí sinh không sử dụng tài liệu. Giám thị coi thi không giải thích gì thêm.}
+\end{center}
+
+\end{document}
